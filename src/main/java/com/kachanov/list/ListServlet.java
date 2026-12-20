@@ -1,11 +1,11 @@
 package com.kachanov.list;
 
-import javax.servlet.ServletException;
-import javax.servlet.http.HttpServlet;
-
 import org.apache.catalina.ContainerServlet;
 import org.apache.catalina.Host;
 import org.apache.catalina.Wrapper;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.http.HttpServlet;
 
 public class ListServlet extends HttpServlet implements ContainerServlet {
 
